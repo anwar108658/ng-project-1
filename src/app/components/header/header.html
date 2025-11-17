@@ -1,0 +1,12 @@
+<header class="flex justify-between items-center p-3 bg-gray-950">
+    <div>
+        <img src="assets/logo.png" class="w-30" alt="">
+    </div>
+    <nav>
+        <ul class="flex justify-center items-center gap-3 text-white font-semibold text-[1.2rem]">
+            @for(n of nav;track n.id){
+                <li class="gradient-text"><a routerLink="{{n.link}}">{{n.title}}</a></li>
+            }
+        </ul>
+    </nav>
+</header>

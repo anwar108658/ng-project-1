@@ -1,0 +1,14 @@
+.gradient-text {
+  /* Apply the linear gradient as a background */
+  background-image: linear-gradient(to right, #f19595, #8fc7ec); 
+
+  /* Clip the background to the shape of the text */
+  background-clip: text; 
+  -webkit-background-clip: text; /* Vendor prefix for broader compatibility */
+
+  /* Make the text color transparent to reveal the background gradient */
+  color: transparent; 
+  -webkit-text-fill-color: transparent; /* Vendor prefix for broader compatibility */
+
+  
+}
